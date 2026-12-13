@@ -10,10 +10,10 @@
 Disciline adalah aplikasi Sistem Informasi Pelanggaran Siswa (SIPS) yang bertujuan untuk mencatat, mengelola, dan melaporkan pelanggaran yang dilakukan siswa di lingkungan sekolah.
 
 - **Version :** v1.0.0
-- **Developer :** Rumah Kodingku
-- **Released On :** July 04, 2024
+- **Developer :** Yusron Sholeh
+- **Released On :** DEC 13, 2026
 - **Status :** Stable Release
-- **Contact :** [rumahkodingku45@gmail.com](mailto:rumahkodingku45@gmail.com)
+- **Contact :** [yusron.sholeh12@gmail.com](mailto:yusron.sholeh12@gmail.com)
 
 ## Contents
 
@@ -64,13 +64,7 @@ API_URL= # Your API URL
 
 - Authentication & Authorization
 - Update Password
-- CRUD (Create, Read, Update, Delete) Agama
 - CRUD (Create, Read, Update, Delete) Tipe Pelanggaran
-- CRUD (Create, Read, Update, Delete) Status
-- CRUD (Create, Read, Update, Delete) Jabatan
-- CRUD (Create, Read, Update, Delete) Golongan
-- CRUD (Create, Read, Update, Delete) Pendidikan
-- CRUD (Create, Read, Update, Delete) Jurusan
 - CRUD (Create, Read, Update, Delete) Guru
 - CRUD (Create, Read, Update, Delete) Kelas
 - CRUD (Create, Read, Update, Delete) Siswa
@@ -96,30 +90,6 @@ $ npm run dev or pnpm run dev
 ### Dashboard Admin
 
 <img src="./public/images/screenshots/3.dashboard_admin1.png" alt="" />
-
-### Master Data | Agama
-
-<img src="./public/images/screenshots/4.agama.png" alt="" />
-
-### Master Data | Status
-
-<img src="./public/images/screenshots/5.status.png" alt="" />
-
-### Master Data | Jabatan
-
-<img src="./public/images/screenshots/6.jabatan.png" alt="" />
-
-### Master Data | Golongan
-
-<img src="./public/images/screenshots/7.golongan.png" alt="" />
-
-### Master Data | Pendidikan
-
-<img src="./public/images/screenshots/8.pendidikan.png" alt="" />
-
-### Master Data | Jurusan
-
-<img src="./public/images/screenshots/9.jurusan.png" alt="" />
 
 ### Master Data | Tipe Pelanggaran
 
